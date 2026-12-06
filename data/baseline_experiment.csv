@@ -1,0 +1,4 @@
+algorithm,avg_cpu_utilization,avg_memory_utilization,avg_task_completion_time,avg_response_time,task_throughput,task_success_rate,sla_violation_pct,load_balancing_score,estimated_energy_wh,total_tasks,completed_tasks,failed_tasks,violated_tasks,total_steps
+Round Robin,14.42,13.63,16.161,0.522,0.8889,100.0,25.0,1.0,7.1515,80,80,0,20,90
+First Fit,12.72,11.37,20.202,0.522,0.8889,100.0,30.0,1.0,7.0451,80,80,0,24,90
+MARL,15.49,14.4,12.912,0.522,0.8889,100.0,10.0,1.0,7.2183,80,80,0,8,90
